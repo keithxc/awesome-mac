@@ -544,6 +544,7 @@ Awesome Mac
 * [SYM](https://github.com/zqqf16/SYM) - iOS 크래시 로그 심볼화 앱. [![][OSS] ![][FREE]](https://github.com/zqqf16/SYM)
 * [tapflow](https://tapflow.dev) - 팀이 이미 가진 Mac에서 iOS 시뮬레이터와 Android 에뮬레이터를 브라우저로 테스트하는 셀프 호스팅 도구. [![][OSS]](https://github.com/jo-duchan/tapflow) ![][FREE]
 * [Testpiler](https://furnacecreek.org/testpiler/) - XCTest 테스트를 Swift Testing으로 변환하는 도구.
+* [tio-gui](https://keithxc.github.io/tio-gui/) - 임베디드 개발자를 위한 `tio` 기반 경량 크로스 플랫폼 시리얼 터미널 워크스페이스. 자동 재연결, HEX+ASCII, 퀵 커맨드, Expect, Modbus RTU, 텔레메트리 플로터 지원. [![][OSS]](https://github.com/keithxc/tio-gui) ![][FREE]
 * [TunnelFlow](https://github.com/XRSec/TunnelFlow) - 로컬 포워딩, 원격 포워딩 및 동적 SOCKS5 프록시를 지원하는 최신 SSH 터널 및 포트 포워딩 관리 도구. [![][OSS]](https://github.com/XRSec/TunnelFlow) ![][FREE]
 * [Xcodes](https://github.com/RobotsAndPencils/XcodesApp) - 여러 Xcode 버전 설치 및 전환. [![][OSS] ![][FREE]](https://github.com/RobotsAndPencils/XcodesApp)
 * [zeplin](https://www.zeplin.io/) - 디자이너와 개발자 협업 도구. ![][FREE]
